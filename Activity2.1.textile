@@ -3,23 +3,18 @@ The only hard part was figuring out how to redirect error mesages when using fpi
 
 
 * nmap script
-
-#! /bin/bash
+<pre><code>#! /bin/bash
 for ip in $(seq 2 50)
 do
 	nmap -sn 10.0.5.$ip | grep "Nmap scan report" | awk '{print }'
-done
+done</code></pre>
 
 * fping script
-
-#! /bin/bash
-
-fping -g -a 10.0.5.2 10.0.5.50 2>/dev/null
+<pre><code>#! /bin/bash
+fping -g -a 10.0.5.2 10.0.5.50 2>/dev/null</code></pre>
 
 * Portscanner script
-
-#! /bin/bash
-
+<pre><code>#! /bin/bash
 hostfile=$1
 portfile=$2
 echo "host,port"
@@ -28,4 +23,4 @@ for host in $(cat $hostfile); do
 		timeout .1 bash -c "echo >/dev/tcp/$host/$port" 2>/dev/null &&
 			echo "$host,$port"
 	done
-done
+done</code></pre>
