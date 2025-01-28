@@ -17,3 +17,17 @@ for host in {1..254}; do
 	timeout .1 bash -c "echo >/dev/tcp/$hostfile.$host/$port" 2>/dev/null &&
 		echo "$hostfile.$host,$port"
 done</code></pre>
+
+* nmap
+<pre><code>#!/bin/bash
+nmap 10.0.5.1-254 -p 53 --open 2>/dev/null | grep "Nmap scan report" | awk '{print $5}'
+</code></pre>
+
+* Reverse Nmap
+<pre><code>#! /bin/bash
+networkPrefix=$1
+server=$2
+for host in {1..254}; do
+	nmap -sL $networkPrefix.$host --dns-server $server -R | grep "Nmap scan report for" | grep "shire" | awk '{print $5, $6}'
+done
+</code></pre>
