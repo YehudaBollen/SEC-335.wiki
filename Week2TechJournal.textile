@@ -1,0 +1,1 @@
+In this lab, I leanred more about how to use DNS to gain more information about active systems.
