@@ -5,3 +5,4 @@ Welcome to the SEC-335 wiki!
 # General Topics
 * Host Discovery
 * * [Activity2.1](https://github.com/YehudaBollen/SEC-335/wiki/Activity2.1)
+* * [Assignment2.1](https://github.com/YehudaBollen/SEC-335/wiki/Assignment2.1)
