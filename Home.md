@@ -10,3 +10,4 @@ Welcome to the SEC-335 wiki!
 * * [Assignment2.1](https://github.com/YehudaBollen/SEC-335/wiki/Assignment2.1)
 * * [Assignment2.2](https://github.com/YehudaBollen/SEC-335/wiki/Assigment2.2)
 * * [Activity3.1](https://github.com/YehudaBollen/SEC-335/wiki/Activity3.1)
+* * [Assignment3.1](https://github.com/YehudaBollen/SEC-335/wiki/Assignment3.1)
