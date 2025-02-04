@@ -1,0 +1,3 @@
+This week we started learning about exploitation once host discovery is complete. I had trouble understanding how we were using the Shellshock exploit, but 
+once I figured out how we were sending commands it made a lot more sense. We were using HTTP request headers to send commands to be remotely executed.
+We also used Hydra to brute force the samwise account, but were unable to ssh into it due to vcenter errors.
