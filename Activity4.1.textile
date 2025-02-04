@@ -1,0 +1,13 @@
+* Finding the services
+nmap -sV <server> -p <port>
+
+* nmap to csv command
+nmaptocsv -i top100.txt -d ','
+
+* Technique used
+For this lab, we used the SHellshock vulnerablity for remote code execution
+
+* List of Passsword
+To generate the list of passwords, I looked at the file /etc/passwd file and looked for users that had the ability to run commands. I then grepped for that
+username in the password list file that was given to us, and then used Hydra to try all the passwords I had found. The ssh was not working so it is no 
+longer part of this lab.
