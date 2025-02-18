@@ -6,6 +6,8 @@ Welcome to the SEC-335 wiki!
 
 [Week3TechJournal](https://github.com/YehudaBollen/SEC-335/wiki/Week3TechJournal)
 
+[Wekk5TechJournal](https://github.com/YehudaBollen/SEC-335/wiki/Week5TechJournal)
+
 # General Topics
 * Host Discovery
 * * [Activity2.1](https://github.com/YehudaBollen/SEC-335/wiki/Activity2.1)
