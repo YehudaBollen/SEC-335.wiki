@@ -13,3 +13,4 @@ john --wordlist=<wordlist> <unshadowFile>
 
 hashcat -m <algo> -a 0 -o <outputfile> <unshadowFile> <wordlist>
 
+Password cracking takes a while so give this time
