@@ -24,3 +24,4 @@ Welcome to the SEC-335 wiki!
 
 * Webshells
 * * [Activity8.1Weevely](https://github.com/YehudaBollen/SEC-335/wiki/Activity8.1)
+* * [Activity8.2ReverseShells](https://github.com/YehudaBollen/SEC-335/wiki/Activity8.2ReverseShells)
