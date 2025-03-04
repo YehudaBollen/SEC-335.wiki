@@ -13,3 +13,5 @@ SQL query
 hashcat command
 * hashcat -m 12100 -a 0 <hashPasswordsFile> <wordlistFile>
 * hashcat --show -m 12100 <hashPasswordsFile>
+
+The main mistake made by the Pippin admins is the use FTP, which allowed for the upload of the php scripts.
