@@ -23,4 +23,4 @@ Welcome to the SEC-335 wiki!
 * * [hashcat and JtR](https://github.com/YehudaBollen/SEC-335/wiki/PasswordCracking)
 
 * Webshells
-* * 
+* * [Activity8.1Weevely](https://github.com/YehudaBollen/SEC-335/wiki/Activity8.1)
