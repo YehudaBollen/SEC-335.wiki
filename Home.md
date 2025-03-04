@@ -21,6 +21,7 @@ Welcome to the SEC-335 wiki!
 
 * Password Cracking
 * * [hashcat and JtR](https://github.com/YehudaBollen/SEC-335/wiki/PasswordCracking)
+* * [Lab7.1ExploitingPippin](https://github.com/YehudaBollen/SEC-335/wiki/Lab7.1)
 
 * Webshells
 * * [Activity8.1Weevely](https://github.com/YehudaBollen/SEC-335/wiki/Activity8.1)
