@@ -29,3 +29,6 @@ Welcome to the SEC-335 wiki!
 
 * Targets
 * * [Gloin](https://github.com/YehudaBollen/SEC-335/wiki/Gloin)
+
+* SUID and WorldWritableFile Hunting
+* * [Activity10.1](https://github.com/YehudaBollen/SEC-335/wiki/Activity10.1WorldWritableHunting)
