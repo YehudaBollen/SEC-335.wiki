@@ -32,3 +32,6 @@ Welcome to the SEC-335 wiki!
 
 * SUID and WorldWritableFile Hunting
 * * [Activity10.1](https://github.com/YehudaBollen/SEC-335/wiki/Activity10.1WorldWritableHunting)
+
+* Exploit Frameworks
+* * [Metasploit](https://github.com/YehudaBollen/SEC-335/wiki/Metasploit)
